@@ -110,6 +110,7 @@ describe("importMemoryWikiOkfBundle", () => {
     const ordersPath = page(result.pagePaths, "orders");
     const orders = parseWikiMarkdown(await read(ordersPath));
     expect(orders.frontmatter).toMatchObject({
+      type: "BigQuery Table",
       pageType: "concept",
       sourceType: "okf",
       provenanceMode: "okf-import",
